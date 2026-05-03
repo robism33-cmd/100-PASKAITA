@@ -1,0 +1,23 @@
+.footer {
+  background: #1f1f1f;
+  color: #fff;
+  padding: 40px 0 20px;
+  text-align: center;
+  position: relative;
+
+  &::before {
+    content: "";
+    width: 80px;
+    height: 3px;
+    background: #007bff;
+    display: block;
+    margin: 0 auto 15px;
+    border-radius: 2px;
+  }
+
+  h3 {
+    font-size: 0.9rem;
+    color: #bbb;
+    margin: 0;
+  }
+}

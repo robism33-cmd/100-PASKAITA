@@ -1,0 +1,192 @@
+{
+  "navigation": {
+    "title": "React Landing Page",
+    "navigationItems": [
+      "features",
+      "about",
+      "services",
+      "gallery",
+      "testimonials",
+      "team",
+      "contact"
+    ]
+  },
+  "header": {
+    "title": "We Build Modern Landing Pages",
+    "subtitle": "Create beautiful, fast and responsive websites with React, Bootstrap and reusable components.",
+    "buttonText": "Learn More"
+  },
+  "features": {
+    "title": "Features",
+    "featureItems": [
+      {
+        "icon": "HiSparkles",
+        "title": "Modern Design",
+        "text": "Clean and responsive UI."
+      },
+      {
+        "icon": "HiLightningBolt",
+        "title": "Fast Performance",
+        "text": "Optimized React components."
+      },
+      {
+        "icon": "HiDeviceMobile",
+        "title": "Responsive Layout",
+        "text": "Works on all devices."
+      },
+      {
+        "icon": "HiCog",
+        "title": "Easy Customization",
+        "text": "Reusable components."
+      }
+    ]
+  },
+  "about": {
+    "title": "About Us",
+    "description": "We build modern web solutions using React.",
+    "whyUsTitle": "Why Choose Us?",
+    "whyUsItems": [
+      "Modern design",
+      "Clean code",
+      "Reusable components",
+      "Fast performance",
+      "Responsive layout",
+      "Bootstrap grid",
+      "SCSS styling",
+      "Simple structure"
+    ]
+  },
+  "services": {
+    "title": "Our Services",
+    "description": "We create modern landing pages.",
+    "serviceItems": [
+      {
+        "icon": "HiDesktopComputer",
+        "title": "Web Design",
+        "text": "Responsive layouts."
+      },
+      {
+        "icon": "HiCode",
+        "title": "Development",
+        "text": "Clean React code."
+      },
+      {
+        "icon": "HiDeviceMobile",
+        "title": "Mobile",
+        "text": "Optimized for mobile."
+      },
+      {
+        "icon": "HiCloud",
+        "title": "Cloud",
+        "text": "Deployment ready."
+      },
+      {
+        "icon": "HiShieldCheck",
+        "title": "Security",
+        "text": "Stable architecture."
+      },
+      {
+        "icon": "HiSupport",
+        "title": "Support",
+        "text": "Easy maintenance."
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Gallery",
+    "description": "Our recent work.",
+    "images": [
+      { "title": "Image 1", "url": "/portfolio/01-small.jpg" },
+      { "title": "Image 2", "url": "/portfolio/02-small.jpg" },
+      { "title": "Image 3", "url": "/portfolio/03-small.jpg" },
+      { "title": "Image 4", "url": "/portfolio/04-small.jpg" },
+      { "title": "Image 5", "url": "/portfolio/05-small.jpg" },
+      { "title": "Image 6", "url": "/portfolio/06-small.jpg" }
+    ]
+  },
+  "feedback": {
+    "title": "What Our Clients Say",
+    "feedbackItems": [
+      {
+        "client": "John Doe",
+        "text": "Great design and clean structure.",
+        "url": "/testimonials/01.jpg"
+      },
+      {
+        "client": "Jane Smith",
+        "text": "Modern and professional.",
+        "url": "/testimonials/02.jpg"
+      },
+      {
+        "client": "Bob Johnson",
+        "text": "Fast and responsive.",
+        "url": "/testimonials/03.jpg"
+      }
+    ]
+  },
+  "team": {
+    "title": "Our Team",
+    "description": "Meet our team.",
+    "members": [
+      {
+        "name": "Tomas Johnson",
+        "role": "designer",
+        "url": "public/team/01.jpg"
+      },
+      {
+        "name": "Kristofer Martinsson",
+        "role": "manager",
+        "url": "public/team/02.jpg"
+      },
+      {
+        "name": "Diana Cendyshev",
+        "role": "developer",
+        "url": "public/team/03.jpg"
+      },
+      {
+        "name": "Linda Evenson",
+        "role": "seo specialist",
+        "url": "public/team/04.jpg"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact Us",
+    "description": "Get in touch.",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "message": "Message",
+      "submit": "Submit"
+    },
+    "contactInfo": {
+      "title": "Get in Touch",
+      "address": "123 Main St, Vilnius, Lithuania",
+      "email": "info@example.com",
+      "phone": "+370 600 00000"
+    },
+    "socialIcons": [
+      {
+        "id": 1,
+        "title": "Facebook",
+        "link": "https://facebook.com",
+        "image": "/social/facebook.png"
+      },
+      {
+        "id": 2,
+        "title": "Instagram",
+        "link": "https://instagram.com",
+        "image": "/social/instagram.png"
+      },
+      {
+        "id": 3,
+        "title": "LinkedIn",
+        "link": "https://linkedin.com",
+        "image": "/social/linkedin.png"
+      }
+    ]
+  },
+  "footer": {
+    "title": "© 2024 React Landing Page"
+  }
+}
